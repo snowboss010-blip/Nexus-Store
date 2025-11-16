@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus Store</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f001a;
+      color: #fff;
+    }
+    header {
+      background: #5a00d1;
+      padding: 20px;
+      text-align: center;
+      font-size: 32px;
+      font-weight: bold;
+    }
+    .banner {
+      padding: 60px;
+      text-align: center;
+      background: linear-gradient(135deg, #5a00d1, #0f001a);
+      font-size: 40px;
+      font-weight: bold;
+    }
+    .produtos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .card {
+      background: #1a0033;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.4);
+    }
+    .btn {
+      margin-top: 10px;
+      display: inline-block;
+      padding: 10px 20px;
+      background: #5a00d1;
+      border-radius: 10px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>NEXUS STORE</header>
+
+  <section class="banner">Contas, Jogos & Serviços Premium</section>
+
+  <section class="produtos">
+    <div class="card">
+      <h3>Conta Steam Full Access</h3>
+      <p>R$ 10,00</p>
+      <a class="btn" href="#">Comprar via PIX</a>
+    </div>
+
+    <div class="card">
+      <h3>GTA V Social Club</h3>
+      <p>R$ 15,00</p>
+      <a class="btn" href="#">Comprar via PIX</a>
+    </div>
+
+    <div class="card">
+      <h3>Gift Card R$50</h3>
+      <p>R$ 50,00</p>
+      <a class="btn" href="#">Comprar via PIX</a>
+    </div>
+  </section>
+
+  <footer style="text-align:center;padding:20px;background:#5a00d1;margin-top:40px;">
+    © 2025 Nexus Store — Todos os direitos reservados.
+  </footer>
+</body>
+</html>
